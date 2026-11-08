@@ -25,7 +25,7 @@ differences. For example, `time_window_low = 10, time_window = 30` includes
 pairs shared exactly 10 or 30 seconds apart, as well as those between them.
 The lower limit defaults to 0.
 
-For a walk-through of the development version, see the [vignette source](https://github.com/nicolarighetti/CooRTweet/blob/master/vignettes/vignette.Rmd).
+For a walk-through of the package, see the [vignette source](https://github.com/nicolarighetti/CooRTweet/blob/master/vignettes/vignette.Rmd).
 
 `generate_coordinated_network()` returns edges above the median edge weight by default (`subgraph = 1`). Set `subgraph = 0` to return the full network with threshold indicators on its edges.
 
@@ -38,14 +38,14 @@ Load it with `data("german_elections_sample", package = "CooRTweet")`.
 
 The **full anonymized dataset is not included in the installed package**. The
 same data previously distributed as `german_elections` is now available only in
-the source repository as [data-raw/german_elections_full.rda](data-raw/german_elections_full.rda).
+the source repository as [data-raw/german_elections_full.rda](https://github.com/nicolarighetti/CooRTweet/blob/master/data-raw/german_elections_full.rda).
 From the root of a repository checkout, load it with:
 
 ```r
 load("data-raw/german_elections_full.rda") # creates german_elections
 ```
 
-Use this full dataset with the [paper reproduction script](vignettes/reproduce_examples.Rmd).
+Use this full dataset with the [paper reproduction script](https://github.com/nicolarighetti/CooRTweet/blob/master/vignettes/reproduce_examples.Rmd).
 The script is kept in the source repository under `vignettes/`, but is not
 included in the installed package or built as a package vignette. Some plot
 panels require non-public data and remain commented out in the public script.
